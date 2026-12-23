@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Do Primeiro Comando à Boa Convivência</title>
+<meta name="claude:search" content="Página de venda (landing page) de um ebook de adestramento positivo para cães. Tem cenas animadas de passeio com guia, páginas do livro para folhear, o plano de 21 dias, o kit de impressão e perguntas frequentes. Visual verde-escuro, creme e laranja, com cães ilustrados.">
+<meta name="description" content="Guia prático de adestramento positivo para cães de todas as idades, com plano de 21 dias e kit para imprimir.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="nav">
+  <a class="marca" href="#inicio">Boa Convivência</a>
+  <nav aria-label="Seções"><a href="#metodo">O método</a><a href="#dentro">Por dentro</a><a href="#plano">21 dias</a><a href="#duvidas">Dúvidas</a></nav>
+  <a class="btn mini" href="https://pay.hotmart.com/O109147544V" target="_blank" rel="noopener">Quero o guia</a>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="txt">
+      <h1>Do primeiro “senta” ao passeio sem puxões.</h1>
+      <p>Um guia prático de adestramento positivo para cães de todas as idades: passo a passo ilustrado, um exercício por vez, sem bronca e sem castigo.</p>
+      <div class="acoes"><a class="btn" href="https://pay.hotmart.com/O109147544V" target="_blank" rel="noopener">Quero o guia</a><a class="link" href="#dentro">Folhear por dentro</a></div>
+      <p class="nota">Ebook em PDF, 28 páginas, com plano de 21 dias e 6 folhas para imprimir.</p>
+    </div>
+    <div class="livro" id="livro"><div class="gira"><img src="img/capa.jpg" width="900" height="1274" alt="Capa do ebook Do Primeiro Comando à Boa Convivência, com um cão caramelo sorrindo"></div></div>
+  </div>
+  <canvas id="cHero" aria-hidden="true"></canvas>
+  <button class="petisco" id="petisco" type="button">Dar um petisco</button>
+</section>
+
+<section class="passeio" id="metodo">
+  <div class="wrap">
+    <div class="cab">
+      <h2>Quem leva quem pra passear?</h2>
+      <p>Quando puxar faz o passeio andar, o próprio puxão vira recompensa. O guia mostra como fazer da guia frouxa o caminho para seguir em frente.</p>
+    </div>
+  </div>
+  <canvas id="cPasseio" role="img" aria-label="Animação: uma pessoa passeia com o cão. A guia estica, a pessoa para, a guia afrouxa e os dois seguem juntos."></canvas>
+  <div class="wrap">
+    <div class="passos" id="passos">
+      <button type="button" aria-pressed="true"><b>Ele puxa</b><span>A guia vira uma linha reta. Não puxe de volta.</span></button>
+      <button type="button" aria-pressed="false"><b>Você para</b><span>Espere com calma até a guia afrouxar.</span></button>
+      <button type="button" aria-pressed="false"><b>Afrouxou? “Sim!”</b><span>Petisco na altura da perna, e o passeio continua.</span></button>
+    </div>
+  </div>
+</section>
+
+<svg class="fio" viewBox="0 0 1400 120" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M-10 30C200 30 260 110 470 96S700 6 900 40s250 80 520 20"/></svg>
+
+<section class="aprende">
+  <div class="wrap">
+    <div class="cab"><h2>O caminho até a boa convivência</h2><p>São seis etapas. Você treina um exercício por vez, em sessões curtas, e só avança quando o anterior está fácil.</p></div>
+    <ol class="etapas" id="etapas"></ol>
+  </div>
+</section>
+
+<section class="dentro" id="dentro">
+  <div class="wrap cab"><h2>Folheie antes de decidir</h2><p>Páginas reais do ebook. Toque em uma para ver maior.</p>
+    <div class="setas"><button type="button" id="ant" aria-label="Páginas anteriores">←</button><button type="button" id="prox" aria-label="Próximas páginas">→</button></div>
+  </div>
+  <div class="paginas" id="paginas" tabindex="0" aria-label="Páginas do ebook"></div>
+</section>
+
+<section class="fases">
+  <div class="wrap">
+    <div class="cab"><h2>Mesmos princípios, ajustes diferentes</h2><p>Cães continuam aprendendo a vida toda. O que muda é o jeito de treinar em cada fase.</p></div>
+    <div class="leque" id="leque"></div>
+  </div>
+</section>
+
+<section class="plano" id="plano">
+  <div class="wrap">
+    <div class="cab"><h2>Três semanas para criar o hábito</h2><p>Um exercício por dia, com dias leves no meio. É uma sugestão de organização: repita um dia sempre que seu cão precisar.</p></div>
+    <div class="calend"><div id="dias"></div>
+      <div class="dia" id="dia" aria-live="polite"></div></div>
+  </div>
+</section>
+
+<section class="kit">
+  <div class="wrap duas">
+    <div>
+      <h2>Imprima e cole na geladeira</h2>
+      <p>O kit de impressão tira o treino da tela e põe na rotina da casa:</p>
+      <ul><li>Diário de evolução</li><li>Checklist dos 21 dias</li><li>Resumo dos comandos</li><li>Sinais do corpo</li><li>Rotina de xixi e cocô</li><li>Combinado da família</li></ul>
+    </div>
+    <div class="folhas" id="folhas"></div>
+  </div>
+</section>
+
+<section class="reels">
+  <div class="wrap duas">
+    <div>
+      <h2>O método em movimento</h2>
+      <p>Dois exercícios do guia em menos de meio minuto: a guia frouxa e o momento do “Sim!”. No ebook, cada um vem com preparação, passo a passo e o erro mais comum.</p>
+    </div>
+    <div class="videos">
+      <figure><video src="video/passeio.mp4" poster="img/v-passeio.jpg" muted loop playsinline preload="none"></video><button type="button" class="play">Pausar</button><figcaption>Guia frouxa, p. 16</figcaption></figure>
+      <figure><video src="video/sim.mp4" poster="img/v-sim.jpg" muted loop playsinline preload="none"></video><button type="button" class="play">Pausar</button><figcaption>O “Sim!”, p. 10</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="base">
+  <div class="wrap duas">
+    <div>
+      <h2>Baseado em evidências, sem promessa mágica</h2>
+      <p>O guia usa só métodos de recompensa, como recomenda a Sociedade Americana de Comportamento Animal Veterinário (AVSAB). As 14 fontes estão listadas no final, com links.</p>
+      <p>Em um estudo com 63 cães, o grupo de reforço positivo respondeu ao menos tão bem quanto o de coleira elétrica. <cite>China, Mills e Cooper, 2020</cite></p>
+    </div>
+    <div class="nao">
+      <h3>O que ele não faz</h3>
+      <ul><li>Não promete cão treinado em 21 dias.</li><li>Não ensina bronca, tranco na guia nem punição.</li><li>Não substitui consulta com médico-veterinário. Medo intenso, dor, agressividade ou mudança repentina pedem avaliação profissional.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="oferta" id="oferta">
+  <div class="wrap">
+    <div class="caixa">
+      <div class="lado"><img src="img/capa.jpg" width="900" height="1274" alt="" loading="lazy"></div>
+      <div>
+        <h2>Comece hoje, no ritmo dele</h2>
+        <ul><li>Ebook ilustrado em PDF, 28 páginas</li><li>Plano prático de 21 dias</li><li>Kit com 6 folhas para imprimir</li><li>Para filhotes, adolescentes, adultos e idosos</li></ul>
+        <a class="btn grande comprar" id="comprar" href="https://pay.hotmart.com/O109147544V" target="_blank" rel="noopener">Comprar o ebook</a>
+        <p class="nota">Preço e formas de pagamento na página da Hotmart.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="duvidas">
+  <div class="wrap duas">
+    <h2>Dúvidas comuns</h2>
+    <div>
+      <details open><summary>Meu cão já é adulto. Ainda dá tempo?</summary><p>Dá. Adultos e idosos também aprendem, às vezes com mais repetição. O guia traz ajustes para cada fase, como piso antiderrapante e sinais de mão para os mais velhos.</p></details>
+      <details><summary>Quanto tempo por dia eu preciso?</summary><p>A sugestão é de 2 a 3 sessões por dia, de poucos minutos cada, com 5 a 10 repetições por exercício.</p></details>
+      <details><summary>Preciso comprar equipamento?</summary><p>O básico é petisco pequeno, peitoral confortável e guia de comprimento fixo. O clicker é opcional: a palavra “Sim!” faz o mesmo papel.</p></details>
+      <details><summary>E se ele errar ou não prestar atenção?</summary><p>Volte um passo, facilite e termine com um acerto. O guia tem uma lista para revisar o que pode estar atrapalhando: distração, recompensa, dificuldade ou desconforto.</p></details>
+      <details><summary>Serve para agressividade ou medo intenso?</summary><p>Não como tratamento. Esses casos precisam de um médico-veterinário, de preferência com formação em comportamento. O guia ajuda a reconhecer os sinais.</p></details>
+      <details><summary>O material foi revisado por veterinário?</summary><p>Esta edição ainda não. O conteúdo se apoia nas 14 fontes citadas, entre estudos, diretrizes veterinárias e materiais educativos.</p></details>
+      <details><summary>Consigo ler no celular?</summary><p>Sim. É um PDF, então abre no celular, no tablet e no computador. As folhas do kit são feitas para imprimir.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="fim">
+  <div class="wrap">
+    <h2>Treinar é conversar com quem não fala a nossa língua.</h2>
+    <a class="btn grande" href="https://pay.hotmart.com/O109147544V" target="_blank" rel="noopener">Quero o guia</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p><b>Do Primeiro Comando à Boa Convivência</b><br>Material educativo. Não substitui consulta com médico-veterinário.</p>
+  <p>Fotos (Unsplash): @welframes, @billstephan, @annadudkova, @helenalopesph, @michael75, @lonski.</p>
+</div></footer>
+
+<div class="barra" id="barra"><span>Ebook + plano de 21 dias</span><a class="btn mini" href="https://pay.hotmart.com/O109147544V" target="_blank" rel="noopener">Quero o guia</a></div>
+<dialog id="zoom" aria-label="Página ampliada"><button type="button" id="fecha">Fechar</button><img alt=""></dialog>
+<script src="rig.js"></script>
+<script src="cao.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
